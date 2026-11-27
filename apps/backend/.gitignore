@@ -1,0 +1,22 @@
+# Environment files
+.env
+.env.*
+!.env.sample
+
+# Go binaries and build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go-boilerplate
+go-boilerplate.exe
+
+# Go workspace files
+go.work
+go.work.sum
+
+# Temporary files
+tmp/

@@ -8,7 +8,7 @@ import (
 
 	"github.com/go-playground/validator/v10"
 	"github.com/labstack/echo/v4"
-	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/errs"
+	"github.com/Jayant-Sharma-Dev/go-tasker/internal/errs"
 )
 
 type Validatable interface {

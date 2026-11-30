@@ -5,7 +5,7 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/handler"
+	"github.com/Jayant-Sharma-Dev/go-tasker/internal/handler"
 	"github.com/labstack/echo/v4"
 )
 

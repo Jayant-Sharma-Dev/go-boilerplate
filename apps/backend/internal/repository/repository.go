@@ -1,6 +1,6 @@
 package repository
 
-import "github.com/Jayant-Sharma-Dev/go-boilerplate/internal/server"
+import "github.com/Jayant-Sharma-Dev/go-tasker/internal/server"
 
 type Repositories struct{}
 

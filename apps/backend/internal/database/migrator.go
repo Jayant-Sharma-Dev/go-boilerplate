@@ -9,7 +9,7 @@ import (
 	"net/url"
 	"strconv"
 
-	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/config"
+	"github.com/Jayant-Sharma-Dev/go-tasker/internal/config"
 
 	"github.com/jackc/pgx/v5"
 	tern "github.com/jackc/tern/v2/migrate"

@@ -1,3 +1,3 @@
 # Frontend
 
-Frontend application for Go Boilerplate.
+Frontend application for Go tasker.

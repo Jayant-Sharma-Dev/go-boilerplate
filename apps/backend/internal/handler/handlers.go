@@ -1,8 +1,8 @@
 package handler
 
 import (
-	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/server"
-	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/service"
+	"github.com/Jayant-Sharma-Dev/go-tasker/internal/server"
+	"github.com/Jayant-Sharma-Dev/go-tasker/internal/service"
 )
 
 type Handlers struct {

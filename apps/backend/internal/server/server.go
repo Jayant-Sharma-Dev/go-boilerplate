@@ -10,10 +10,10 @@ import (
 	"github.com/newrelic/go-agent/v3/integrations/nrredis-v9"
 	"github.com/redis/go-redis/v9"
 	"github.com/rs/zerolog"
-	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/config"
-	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/database"
-	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/lib/job"
-	loggerPkg "github.com/Jayant-Sharma-Dev/go-boilerplate/internal/logger"
+	"github.com/Jayant-Sharma-Dev/go-tasker/internal/config"
+	"github.com/Jayant-Sharma-Dev/go-tasker/internal/database"
+	"github.com/Jayant-Sharma-Dev/go-tasker/internal/lib/job"
+	loggerPkg "github.com/Jayant-Sharma-Dev/go-tasker/internal/logger"
 )
 
 type Server struct {

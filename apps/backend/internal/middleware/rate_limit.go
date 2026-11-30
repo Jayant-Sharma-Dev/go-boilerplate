@@ -1,7 +1,7 @@
 package middleware
 
 import (
-	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/server"
+	"github.com/Jayant-Sharma-Dev/go-tasker/internal/server"
 )
 
 type RateLimitMiddleware struct {

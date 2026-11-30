@@ -3,7 +3,7 @@ package job
 import (
 	"github.com/hibiken/asynq"
 	"github.com/rs/zerolog"
-	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/config"
+	"github.com/Jayant-Sharma-Dev/go-tasker/internal/config"
 )
 
 type JobService struct {

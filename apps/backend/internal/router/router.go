@@ -5,10 +5,10 @@ import (
 
 	"github.com/labstack/echo/v4"
 	echoMiddleware "github.com/labstack/echo/v4/middleware"
-	"github.com/Jayant-Sharma-Dev/go-tasker/internal/handler"
-	"github.com/Jayant-Sharma-Dev/go-tasker/internal/middleware"
-	"github.com/Jayant-Sharma-Dev/go-tasker/internal/server"
-	"github.com/Jayant-Sharma-Dev/go-tasker/internal/service"
+	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/handler"
+	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/middleware"
+	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/server"
+	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/service"
 	"golang.org/x/time/rate"
 )
 

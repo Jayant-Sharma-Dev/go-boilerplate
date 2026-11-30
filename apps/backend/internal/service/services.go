@@ -1,9 +1,9 @@
 package service
 
 import (
-	"github.com/Jayant-Sharma-Dev/go-tasker/internal/lib/job"
-	"github.com/Jayant-Sharma-Dev/go-tasker/internal/repository"
-	"github.com/Jayant-Sharma-Dev/go-tasker/internal/server"
+	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/lib/job"
+	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/repository"
+	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/server"
 )
 
 type Services struct {

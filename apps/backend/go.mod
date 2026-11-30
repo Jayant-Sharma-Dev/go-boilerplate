@@ -1,4 +1,4 @@
-module github.com/Jayant-Sharma-Dev/go-tasker
+module github.com/Jayant-Sharma-Dev/go-boilerplate
 
 go 1.27.3
 

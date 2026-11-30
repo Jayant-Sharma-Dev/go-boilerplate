@@ -11,8 +11,8 @@
 *.dylib
 *.test
 *.out
-go-tasker
-go-tasker.exe
+go-boilerplate
+go-boilerplate.exe
 
 # Go workspace files
 go.work

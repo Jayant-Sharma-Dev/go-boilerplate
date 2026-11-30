@@ -11,7 +11,7 @@ import (
 	"github.com/newrelic/go-agent/v3/newrelic"
 	"github.com/rs/zerolog"
 	"github.com/rs/zerolog/pkgerrors"
-	"github.com/Jayant-Sharma-Dev/go-tasker/internal/config"
+	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/config"
 )
 
 // LoggerService manages New Relic integration and logger creation

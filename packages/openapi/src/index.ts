@@ -38,8 +38,8 @@ export const OpenAPI = Object.assign(
       openapi: "3.0.2",
       info: {
         version: "1.0.0",
-        title: "tasker REST API - Documentation",
-        description: "tasker REST API - Documentation",
+        title: "Boilerplate REST API - Documentation",
+        description: "Boilerplate REST API - Documentation",
       },
       servers: [
         {

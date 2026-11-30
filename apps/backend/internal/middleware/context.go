@@ -6,8 +6,8 @@ import (
 	"github.com/labstack/echo/v4"
 	"github.com/newrelic/go-agent/v3/newrelic"
 	"github.com/rs/zerolog"
-	"github.com/Jayant-Sharma-Dev/go-tasker/internal/logger"
-	"github.com/Jayant-Sharma-Dev/go-tasker/internal/server"
+	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/logger"
+	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/server"
 )
 
 const (

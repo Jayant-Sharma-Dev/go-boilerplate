@@ -4,9 +4,9 @@ import (
 	"time"
 
 	"github.com/rs/zerolog"
-	"github.com/Jayant-Sharma-Dev/go-tasker/internal/config"
-	"github.com/Jayant-Sharma-Dev/go-tasker/internal/database"
-	"github.com/Jayant-Sharma-Dev/go-tasker/internal/server"
+	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/config"
+	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/database"
+	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/server"
 )
 
 // CreateTestServer creates a server instance for testing

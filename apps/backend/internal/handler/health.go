@@ -6,8 +6,8 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/Jayant-Sharma-Dev/go-tasker/internal/middleware"
-	"github.com/Jayant-Sharma-Dev/go-tasker/internal/server"
+	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/middleware"
+	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/server"
 
 	"github.com/labstack/echo/v4"
 )

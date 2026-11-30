@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Jayant-Sharma-Dev/go-tasker/internal/config"
-	"github.com/Jayant-Sharma-Dev/go-tasker/internal/database"
+	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/config"
+	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/database"
 	"github.com/google/uuid"
 	"github.com/jackc/pgx/v5/pgxpool"
 	"github.com/rs/zerolog"

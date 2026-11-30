@@ -12,11 +12,11 @@ export default defineConfig({
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
-      "@tasker/openapi": path.resolve(
+      "@boilerplate/openapi": path.resolve(
         __dirname,
         "../../packages/openapi/src"
       ),
-      "@tasker/zod": path.resolve(__dirname, "../../packages/zod/src"),
+      "@boilerplate/zod": path.resolve(__dirname, "../../packages/zod/src"),
     },
   },
 });

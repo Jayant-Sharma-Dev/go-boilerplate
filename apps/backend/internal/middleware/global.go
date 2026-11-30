@@ -7,9 +7,9 @@ import (
 	"github.com/labstack/echo/v4/middleware"
 	"github.com/pkg/errors"
 	"github.com/rs/zerolog"
-	"github.com/Jayant-Sharma-Dev/go-tasker/internal/errs"
-	"github.com/Jayant-Sharma-Dev/go-tasker/internal/server"
-	"github.com/Jayant-Sharma-Dev/go-tasker/internal/sqlerr"
+	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/errs"
+	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/server"
+	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/sqlerr"
 )
 
 type GlobalMiddlewares struct {

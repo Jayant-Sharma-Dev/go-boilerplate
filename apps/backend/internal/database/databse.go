@@ -14,8 +14,8 @@ import (
 	"github.com/jackc/pgx/v5/tracelog"
 	"github.com/newrelic/go-agent/v3/integrations/nrpgx5"
 	"github.com/rs/zerolog"
-	"github.com/Jayant-Sharma-Dev/go-tasker/internal/config"
-	loggerConfig "github.com/Jayant-Sharma-Dev/go-tasker/internal/logger"
+	"github.com/Jayant-Sharma-Dev/go-boilerplate/internal/config"
+	loggerConfig "github.com/Jayant-Sharma-Dev/go-boilerplate/internal/logger"
 )
 
 type Database struct {
